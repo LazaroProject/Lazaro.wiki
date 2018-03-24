@@ -3,6 +3,7 @@
 # Comandos de Lázaro
 
 * `Meta + Shift + A` el lector detendrá la lectura.
+* `Meta + Shift + Q` el lector leerá el contenedor de código en el que se esté haciendo foco.
 * `Meta + Tab` navegación.
 
 # Comandos de Pharo

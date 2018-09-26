@@ -1,4 +1,5 @@
 ## Requisitos
+* Pharo 6.1
 * Para que Lázaro sea capaz de leer el contenido dentro de Pharo es necesario instalar al menos un TTS en el Sistema Operativo.
 Actualmente Lázaro soporta:
 ### En Linux
@@ -23,6 +24,7 @@ Metacello new
 * Ir a `Settings > Software Configuration Manager > Lazaro` y seleccionar el TTS de preferencia.
 
 ## Requirements
+* Pharo 6.1
 * Lázaro needs a TTS to be able to read the content inside Pharo, so we need to install at least one. We are currently supporting:
 
 ### On Linux

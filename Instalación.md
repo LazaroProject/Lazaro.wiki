@@ -21,7 +21,7 @@ Metacello new
   repository: 'github://LazaroProject/Lazaro:master';
   load.
 ``` 
-* Ir a `Settings > Software Configuration Manager > Lazaro` y seleccionar el TTS de preferencia.
+* Ir a `System > Settings > Software Configuration Manager > Lazaro` y seleccionar el TTS de preferencia.
 
 ## Requirements
 * Pharo 6.1
@@ -48,4 +48,4 @@ Metacello new
   load.
 ``` 
 
-* Go to `Settings > Software Configuration Manager > Lazaro` and select the TTS you prefer.
+* Go to `System > Settings > Software Configuration Manager > Lazaro` and select the TTS you prefer.

@@ -1,5 +1,9 @@
-# English
-Go to the english documentation by clicking here!
+[Home](https://github.com/LazaroProject/Lazaro/wiki)
 
-# Español
-Diríjase a la documentación en español clickeando acá!
+English
+* [Installation](https://github.com/LazaroProject/Lazaro/wiki/Installation)
+* [Shortcuts](https://github.com/LazaroProject/Lazaro/wiki/Shortcuts)
+
+Español
+* [Instalación](https://github.com/LazaroProject/Lazaro/wiki/Instalaci%C3%B3n)
+* [Comandos](https://github.com/LazaroProject/Lazaro/wiki/Comandos)
